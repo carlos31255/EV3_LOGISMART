@@ -1,0 +1,43 @@
+{
+  "n_filas": 1050000,
+  "semillas": 5,
+  "umbral_base": 0.15,
+  "acierto_pronostico": 0.8,
+  "falsa_alarma": 0.05,
+  "resumen": [
+    {
+      "variante": "base",
+      "roc_auc": 0.7061,
+      "pr_auc": 0.3029,
+      "recall_medio": 0.3132,
+      "recall_min": 0.3041,
+      "recall_max": 0.3201,
+      "mejora_pp_media": 0.0,
+      "mejora_pp_min": 0.0,
+      "mejora_pp_max": 0.0
+    },
+    {
+      "variante": "pronostico_80",
+      "roc_auc": 0.7171,
+      "pr_auc": 0.3171,
+      "recall_medio": 0.3243,
+      "recall_min": 0.3156,
+      "recall_max": 0.3309,
+      "mejora_pp_media": 1.1161,
+      "mejora_pp_min": 0.9589,
+      "mejora_pp_max": 1.2408
+    },
+    {
+      "variante": "lluvia_exacta",
+      "roc_auc": 0.7274,
+      "pr_auc": 0.3381,
+      "recall_medio": 0.3393,
+      "recall_min": 0.3319,
+      "recall_max": 0.3452,
+      "mejora_pp_media": 2.6156,
+      "mejora_pp_min": 2.2456,
+      "mejora_pp_max": 2.8447
+    }
+  ],
+  "nota": "Efecto dependiente del peso de la lluvia en el generador sintético."
+}
